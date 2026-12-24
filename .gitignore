@@ -1,0 +1,17 @@
+/target
+/node_modules
+/dist
+/.fixtures
+/.webview2
+/keys
+/src-tauri/gen/schemas
+/src-tauri/binaries
+*.log
+/.internal
+/.cargo
+/.fixtures
+.env*
+*.key
+*.pem
+*.db
+__pycache__/

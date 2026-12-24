@@ -1,0 +1,16 @@
+{
+  "$schema": "https://biomejs.dev/schemas/2.6.12/schema.json",
+  "files": {
+    "includes": ["src/**", "e2e/**", "scripts/**", "*.ts", "*.json", "!src-tauri", "!dist", "!target"]
+  },
+  "formatter": { "indentStyle": "space", "lineWidth": 110 },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "preset": "recommended",
+      "style": { "noDescendingSpecificity": "off" },
+      "complexity": { "noImportantStyles": "off" }
+    }
+  },
+  "css": { "parser": { "tailwindDirectives": true } }
+}

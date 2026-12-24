@@ -1,0 +1,64 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (C) 2026 Waseem Anjum */
+
+:root {
+  --film: #0b0b0b;
+  --edge: #c98a3c;
+  --label-red: #e5483b;
+  --label-yellow: #e8c02c;
+  --label-green: #4caf50;
+  --label-blue: #4a8df0;
+  --label-purple: #a56be0;
+  --radius: 3px;
+  --radius-panel: 6px;
+  --control: 28px;
+  --control-small: 24px;
+  --size-film: 11px;
+  --size-small: 12px;
+  --size-body: 13px;
+  --size-heading: 15px;
+  --size-title: 28px;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+[data-theme="dark"] {
+  color-scheme: dark;
+  --stage: #161616;
+  --stage-dim: #a6a6a6;
+  --mark-pick: #ff9b2f;
+  --mark-reject: #ff5a48;
+  --chrome: #1f1f1f;
+  --raised: #2b2b2b;
+  --hover: #333333;
+  --line: #383838;
+  --edge-strong: #6e6e6e;
+  --text: #e8e8e8;
+  --dim: #a6a6a6;
+  --amber: #ff9b2f;
+  --amber-hover: #ffb05a;
+  --amber-press: #e0841e;
+  --amber-text: #ffab52;
+  --on-amber: #1c1100;
+  --red: #ff7566;
+  --shadow: 0 10px 28px rgb(0 0 0 / 0.55), 0 2px 6px rgb(0 0 0 / 0.4);
+}
+[data-theme="light"] {
+  color-scheme: light;
+  --stage: #cacaca;
+  --stage-dim: #3f3f3f;
+  --mark-pick: #8a4a00;
+  --mark-reject: #a81c10;
+  --chrome: #ececec;
+  --raised: #fafafa;
+  --hover: #dcdcdc;
+  --line: #c2c2c2;
+  --edge-strong: #7c7c7c;
+  --text: #1a1a1a;
+  --dim: #535353;
+  --amber: #f08a18;
+  --amber-hover: #ff9f38;
+  --amber-press: #d4760c;
+  --amber-text: #8a4a00;
+  --on-amber: #1c1100;
+  --red: #b3261a;
+  --shadow: 0 10px 26px rgb(0 0 0 / 0.2), 0 2px 5px rgb(0 0 0 / 0.14);
+}

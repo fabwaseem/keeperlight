@@ -1,0 +1,59 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Keeperlight",
+  "version": "0.1.0",
+  "identifier": "app.keeperlight.desktop",
+  "build": {
+    "beforeDevCommand": "pnpm dev",
+    "devUrl": "http://localhost:1436",
+    "beforeBuildCommand": "pnpm raw-helper && pnpm build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Keeperlight",
+        "width": 1440,
+        "height": 900,
+        "minWidth": 960,
+        "minHeight": 600,
+        "decorations": false,
+        "shadow": true,
+        "dragDropEnabled": true,
+        "backgroundColor": "#161616"
+      }
+    ],
+    "security": {
+      "csp": {
+        "default-src": "'self'",
+        "script-src": "'self'",
+        "style-src": "'self' 'unsafe-inline'",
+        "font-src": "'self'",
+        "img-src": "'self' data: blob: http://kl.localhost kl:",
+        "connect-src": "'self' ipc: http://ipc.localhost http://kl.localhost kl:",
+        "object-src": "'none'",
+        "base-uri": "'none'",
+        "frame-ancestors": "'none'"
+      }
+    }
+  },
+  "plugins": { "updater": { "pubkey": "", "endpoints": [] } },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "category": "Photography",
+    "publisher": "Waseem Anjum",
+    "license": "AGPL-3.0-only",
+    "homepage": "https://fabwaseem.com/",
+    "copyright": "Copyright © 2026 Waseem Anjum",
+    "shortDescription": "Fast photo culling",
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.ico"],
+    "externalBin": ["binaries/keeperlight-raw"],
+    "resources": { "samples/*": "samples/", "../THIRD-PARTY.md": "THIRD-PARTY.md", "../LICENSE": "LICENSE" },
+    "windows": {
+      "webviewInstallMode": { "type": "downloadBootstrapper" },
+      "nsis": { "installMode": "currentUser" }
+    }
+  }
+}

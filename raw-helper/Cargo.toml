@@ -1,0 +1,10 @@
+[package]
+name = "keeperlight-raw"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Stand-alone RAW decoder used by Keeperlight when a file has no usable embedded preview"
+
+[dependencies]
+rawler = "0.8.0"
